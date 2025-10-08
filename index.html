@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Fighter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Soccer Fighter</h1>
+    <div class="game-container">
+        <div class="health-bars">
+            <!-- Player 1 Health -->
+            <div class="player-health">
+                <div id="player1-health-bar-inner" class="health-bar-inner"></div>
+                <div id="player1-health-bar-outer" class="health-bar-outer"></div>
+            </div>
+            <!-- Timer -->
+            <div id="timer" class="timer">60</div>
+            <!-- Player 2 Health -->
+            <div class="player-health">
+                <div id="player2-health-bar-inner" class="health-bar-inner" style="background-color: blue;"></div>
+                <div id="player2-health-bar-outer" class="health-bar-outer"></div>
+            </div>
+        </div>
+        <div id="game-status" class="game-status"></div>
+        <canvas></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
